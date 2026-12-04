@@ -21,22 +21,7 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   });
 
-  // 予約フォームの送信処理
-  const form = document.querySelector("#reservation-form");
-
-  if (form) {
-    form.addEventListener("submit", event => {
-      event.preventDefault();
-
-      form.innerHTML = `
-        <div class="success-message">
-          <h3>THANK YOU</h3>
-          <p>予約希望を受け付けました。</p>
-          <p>内容を確認のうえ、ご連絡いたします。</p>
-        </div>
-      `;
-    });
-  }
+  
 
   // スクロール時のフェードイン
   const fadeElements = document.querySelectorAll(
