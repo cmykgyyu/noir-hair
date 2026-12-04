@@ -110,30 +110,34 @@
   <h2>RESERVATION</h2>
   <p>ご予約・お問い合わせはこちらから。</p>
 
-  <form id="reservation-form">
-    <label for="name">NAME</label>
-    <input type="text" id="name" placeholder="お名前" required>
+  <form id="reservation-form" action="https://formsubmit.co/xiaoshanzhong5@gmail.com" method="POST">
 
-    <label for="email">EMAIL</label>
-    <input type="email" id="email" placeholder="メールアドレス" required>
+  <input type="hidden" name="_next" value="https://cmykgyyu.github.io/noir-hair/">
 
-    <label for="date">DATE</label>
-    <input type="date" id="date" required>
+  <label for="name">NAME</label>
+  <input type="text" id="name" name="お名前" placeholder="お名前" required>
 
-    <label for="menu">MENU</label>
-    <select id="menu" required>
-      <option value="">メニューを選択</option>
-      <option>カット</option>
-      <option>カラー</option>
-      <option>カット＋カラー</option>
-      <option>パーマ</option>
-    </select>
+  <label for="email">EMAIL</label>
+  <input type="email" id="email" name="メールアドレス" placeholder="メールアドレス" required>
 
-    <label for="message">MESSAGE</label>
-    <textarea id="message" placeholder="ご要望など"></textarea>
+  <label for="date">DATE</label>
+  <input type="date" id="date" name="予約希望日" required>
 
-    <button type="submit" class="main-button">SEND REQUEST ↗</button>
-  </form>
+  <label for="menu">MENU</label>
+  <select id="menu" name="メニュー" required>
+    <option value="">メニューを選択</option>
+    <option>カット</option>
+    <option>カラー</option>
+    <option>カット＋カラー</option>
+    <option>パーマ</option>
+  </select>
+
+  <label for="message">MESSAGE</label>
+  <textarea id="message" name="ご要望" placeholder="ご要望など"></textarea>
+
+  <button type="submit" class="main-button">SEND REQUEST ↗</button>
+
+</form>
 </section>
 
 
