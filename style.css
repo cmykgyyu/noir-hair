@@ -728,3 +728,14 @@ footer p {
   padding: 16px;
   cursor: pointer;
 }
+
+/* スマホの日付入力欄 */
+#reservation-form input[type="date"] {
+  color: #222;
+  -webkit-text-fill-color: #222;
+  background-color: #f5f4f1;
+  color-scheme: light;
+  appearance: none;
+  -webkit-appearance: none;
+  min-height: 55px;
+}
