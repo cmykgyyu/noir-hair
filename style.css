@@ -737,3 +737,15 @@ footer p {
   color-scheme: light;
   min-height: 55px;
 }
+
+#reservation-form label[for="date"] {
+  display: block;
+  color: #222 !important;
+  margin-bottom: 8px;
+}
+
+#reservation-form input[type="date"] {
+  color: #222 !important;
+  -webkit-text-fill-color: #222 !important;
+  color-scheme: light;
+}
