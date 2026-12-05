@@ -759,3 +759,25 @@ footer p {
   -webkit-text-fill-color: #222 !important;
   color-scheme: light;
 }
+
+/* 予約ボタンのデザイン */
+#reservation-form button.main-button {
+  background: #222 !important;
+  color: #f5f4f0 !important;
+  border: 1px solid #222 !important;
+  border-radius: 0 !important;
+  width: 100%;
+  padding: 20px;
+  font-size: 14px;
+  letter-spacing: 4px;
+  cursor: pointer;
+  -webkit-appearance: none;
+  appearance: none;
+  transition: 0.3s;
+}
+
+/* マウスを乗せたとき */
+#reservation-form button.main-button:hover {
+  background: #f5f4f0 !important;
+  color: #222 !important;
+}
