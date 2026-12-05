@@ -700,6 +700,16 @@ footer p {
   max-width: 500px;
   margin: 40px auto 0;
 }
+#reservation-form input[type="date"] {
+  color: #222 !important;
+  -webkit-text-fill-color: #222 !important;
+  background: #fff !important;
+  color-scheme: light;
+  font-size: 16px;
+  min-height: 55px;
+  padding: 15px;
+  border: 1px solid #ccc;
+}
 
 #reservation-form label {
   font-size: 11px;
