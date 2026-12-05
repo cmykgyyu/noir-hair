@@ -781,3 +781,36 @@ footer p {
   background: #f5f4f0 !important;
   color: #222 !important;
 }
+
+/* 予約フォームの入力欄 */
+#reservation-form input,
+#reservation-form select,
+#reservation-form textarea {
+  background: #fff !important;
+  color: #222 !important;
+  border: 1px solid #ccc !important;
+  border-radius: 0 !important;
+  font-size: 16px;
+  padding: 18px;
+  width: 100%;
+  font-family: inherit;
+}
+
+/* 入力中 */
+#reservation-form input:focus,
+#reservation-form select:focus,
+#reservation-form textarea:focus {
+  outline: none;
+  border-color: #222 !important;
+}
+
+/* 要望欄 */
+#reservation-form textarea {
+  min-height: 150px;
+  resize: vertical;
+}
+
+/* 入力欄の余白 */
+#reservation-form {
+  gap: 18px;
+}
